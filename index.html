@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -195,6 +194,7 @@ h3{font-size:clamp(1.25rem,1rem + .8vw,1.5rem)}
 .gb .tot{margin:28px 0 22px}
 /* club */
 .two{display:grid;gap:clamp(16px,3vw,32px);grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.sp{min-width:0}
 .sp .media{--ar:4/5}
 .sp .pb{padding:22px 0 0}
 .role{font:500 11px/1.5 var(--fb);letter-spacing:.18em;text-transform:uppercase;color:var(--mu);margin-top:10px}
@@ -339,14 +339,14 @@ h3{font-size:clamp(1.25rem,1rem + .8vw,1.5rem)}
     </div>
     <div class="vis rv" style="--i:2">
       <figure class="media">
-        <!-- ФОТО 1: тёплый интерьер спа-зоны — тёмный камень, дерево, свечи, мягкий свет; вертикальный кадр -->
-        <img src="1.jpg" alt="Интерьер спа-клуба МОРО СПА" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+        <!-- ФОТО 1.jpg (корень репозитория): тёплый интерьер спа-зоны — тёмный камень, дерево, свечи, мягкий свет; вертикальный кадр -->
+        <img src="1.jpg" alt="Интерьер спа-клуба МОРО СПА" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
         <div class="ph"><svg class="ic"><use href="#i-image"/></svg><small>1.jpg</small></div>
         <figcaption class="cap"><b>01</b>Тишина</figcaption>
       </figure>
       <figure class="media">
-        <!-- ФОТО 2: ритуал крупным планом — тёплое масло, полотенца, травы; вертикальный кадр -->
-        <img src="2.jpg" alt="Спа-ритуал в МОРО СПА" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+        <!-- ФОТО 2.jpg (корень репозитория): ритуал крупным планом — тёплое масло, полотенца, травы; вертикальный кадр -->
+        <img src="2.jpg" alt="Спа-ритуал в МОРО СПА" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
         <div class="ph"><svg class="ic"><use href="#i-image"/></svg><small>2.jpg</small></div>
         <figcaption class="cap"><b>02</b>Ритуал</figcaption>
       </figure>
@@ -376,10 +376,13 @@ h3{font-size:clamp(1.25rem,1rem + .8vw,1.5rem)}
     <button class="fl" data-f="care" aria-pressed="false">Уход</button>
   </div>
 
+  <!-- Распределение фото по карточкам (порядок карточек: 3, 4, 5, 1, 2, 3): соседние карточки не повторяются ни в сетке на 1, 2 или 3 колонки, ни при фильтрации -->
   <div class="cards rv" style="--i:2">
+
     <article class="pc" data-c="massage" data-price="7800">
       <div class="media">
-        <img src="3.jpg" alt="Массаж «Глубокий сон»" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+        <!-- ФОТО 3.jpg: массаж спины тёплым маслом, мягкий боковой свет, руки мастера -->
+        <img src="3.jpg" alt="Массаж «Глубокий сон»" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
         <div class="ph"><svg class="ic"><use href="#i-image"/></svg><small>3.jpg</small></div>
         <span class="tg"><svg class="ic"><use href="#i-clock"/></svg>90 мин</span>
       </div>
@@ -392,7 +395,8 @@ h3{font-size:clamp(1.25rem,1rem + .8vw,1.5rem)}
 
     <article class="pc" data-c="massage" data-price="9600">
       <div class="media">
-        <img src="4.jpg" alt="Базальтовый массаж" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+        <!-- ФОТО 4.jpg: базальтовые камни, тёплый полумрак, спокойная композиция -->
+        <img src="4.jpg" alt="Базальтовый массаж" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
         <div class="ph"><svg class="ic"><use href="#i-image"/></svg><small>4.jpg</small></div>
         <span class="tg"><svg class="ic"><use href="#i-clock"/></svg>120 мин</span>
       </div>
@@ -405,7 +409,8 @@ h3{font-size:clamp(1.25rem,1rem + .8vw,1.5rem)}
 
     <article class="pc" data-c="ritual" data-price="13500">
       <div class="media">
-        <img src="5.jpg" alt="Ритуал «Янтарный свет»" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+        <!-- ФОТО 5.jpg: спа-ритуал — скраб, мёд, травы, обёртывание, янтарный свет -->
+        <img src="5.jpg" alt="Ритуал «Янтарный свет»" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
         <div class="ph"><svg class="ic"><use href="#i-image"/></svg><small>5.jpg</small></div>
         <span class="tg"><svg class="ic"><use href="#i-clock"/></svg>150 мин</span>
       </div>
@@ -418,7 +423,8 @@ h3{font-size:clamp(1.25rem,1rem + .8vw,1.5rem)}
 
     <article class="pc" data-c="ritual" data-price="6900">
       <div class="media">
-        <img src="1.jpg" alt="Хаммам «Белый камень»" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+        <!-- ФОТО 1.jpg: каменный хаммам / интерьер спа-зоны — пар, камень, мягкий свет (то же фото используется на экране «Атмосфера», здесь соседние карточки его не повторяют) -->
+        <img src="1.jpg" alt="Хаммам «Белый камень»" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
         <div class="ph"><svg class="ic"><use href="#i-image"/></svg><small>1.jpg</small></div>
         <span class="tg"><svg class="ic"><use href="#i-clock"/></svg>90 мин</span>
       </div>
@@ -431,7 +437,8 @@ h3{font-size:clamp(1.25rem,1rem + .8vw,1.5rem)}
 
     <article class="pc" data-c="duo" data-price="19800">
       <div class="media">
-        <img src="2.jpg" alt="Парный ритуал «Два берега»" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+        <!-- ФОТО 2.jpg: парный ритуал — тёплое масло, полотенца, свечи (то же фото используется на экране «Атмосфера») -->
+        <img src="2.jpg" alt="Парный ритуал «Два берега»" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
         <div class="ph"><svg class="ic"><use href="#i-image"/></svg><small>2.jpg</small></div>
         <span class="tg"><svg class="ic"><use href="#i-clock"/></svg>120 мин</span>
       </div>
@@ -444,8 +451,9 @@ h3{font-size:clamp(1.25rem,1rem + .8vw,1.5rem)}
 
     <article class="pc" data-c="care" data-price="6400">
       <div class="media">
-        <img src="7.jpg" alt="Уход «Сияние севера»" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-        <div class="ph"><svg class="ic"><use href="#i-image"/></svg><small>7.jpg</small></div>
+        <!-- ФОТО 3.jpg: уход — мягкий свет, спокойный крупный план (повтор карточки «Глубокий сон» стоит в другом конце сетки, рядом с ним дублей нет) -->
+        <img src="3.jpg" alt="Уход «Сияние севера»" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+        <div class="ph"><svg class="ic"><use href="#i-image"/></svg><small>3.jpg</small></div>
         <span class="tg"><svg class="ic"><use href="#i-clock"/></svg>90 мин</span>
       </div>
       <div class="pb">
@@ -454,6 +462,7 @@ h3{font-size:clamp(1.25rem,1rem + .8vw,1.5rem)}
         <div class="pf"><span class="pr"><b>6&nbsp;400</b><i>₽</i></span><button class="lk" data-open="card">Забронировать<svg class="ic"><use href="#i-arrow"/></svg></button></div>
       </div>
     </article>
+
   </div>
 
   <section class="cfg rv" style="--i:3" id="cfg" aria-label="Конструктор ритуала">
@@ -473,8 +482,6 @@ h3{font-size:clamp(1.25rem,1rem + .8vw,1.5rem)}
   </section>
 </div>
 </section>
-
-
 
 <!-- ============ 3. СЕРТИФИКАТЫ ============ -->
 <section class="view" id="v-gifts" aria-label="Сертификаты" inert>
@@ -514,6 +521,7 @@ h3{font-size:clamp(1.25rem,1rem + .8vw,1.5rem)}
   </div>
 </div>
 </section>
+
 <!-- ============ 4. КЛУБ ============ -->
 <section class="view" id="v-club" aria-label="Клуб" inert>
 <div class="wrap">
@@ -524,7 +532,8 @@ h3{font-size:clamp(1.25rem,1rem + .8vw,1.5rem)}
   <div class="two rv" style="--i:1">
     <article class="sp">
       <div class="media">
-        <img src="6.jpg" alt="Анна Воронцова, ведущий мастер телесных практик" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+        <!-- ФОТО 6.jpg: портрет мастера (Анна Воронцова) — тёплый свет, нейтральный тёмный фон, спокойный взгляд -->
+        <img src="6.jpg" alt="Анна Воронцова, ведущий мастер телесных практик" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
         <div class="ph"><svg class="ic"><use href="#i-image"/></svg><small>6.jpg</small></div>
       </div>
       <div class="pb">
@@ -536,7 +545,8 @@ h3{font-size:clamp(1.25rem,1rem + .8vw,1.5rem)}
     </article>
     <article class="sp">
       <div class="media">
-        <img src="7.jpg" alt="Игорь Лебедев, мастер хаммама и парных ритуалов" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+        <!-- ФОТО 7.jpg: портрет мастера (Игорь Лебедев) — тёплый свет, хаммам или кедровая парная на фоне -->
+        <img src="7.jpg" alt="Игорь Лебедев, мастер хаммама и парных ритуалов" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
         <div class="ph"><svg class="ic"><use href="#i-image"/></svg><small>7.jpg</small></div>
       </div>
       <div class="pb">
@@ -547,12 +557,36 @@ h3{font-size:clamp(1.25rem,1rem + .8vw,1.5rem)}
       </div>
     </article>
   </div>
-</div>
-</section>
 
-  
-  
+  <div class="sec">
+    <div class="sh"><p class="eyebrow">Пространство</p><h2><span class="th">Пять зон</span> <b>тишины</b></h2></div>
+    <ul class="zl">
+      <li><span class="n">01</span><span>Каменный хаммам</span><svg class="ic"><use href="#i-stone"/></svg></li>
+      <li><span class="n">02</span><span>Кедровая парная</span><svg class="ic"><use href="#i-cedar"/></svg></li>
+      <li><span class="n">03</span><span>Зал звуковых медитаций</span><svg class="ic"><use href="#i-sound"/></svg></li>
+      <li><span class="n">04</span><span>Чайная гостиная</span><svg class="ic"><use href="#i-cup"/></svg></li>
+      <li><span class="n">05</span><span>Кабинеты для парных ритуалов</span><svg class="ic"><use href="#i-moon"/></svg></li>
+    </ul>
+  </div>
 
+  <div class="sec">
+    <div class="sh"><p class="eyebrow">Вопросы</p><h2><span class="th">Перед</span> <b>визитом</b></h2></div>
+    <div class="fq" id="fq">
+      <div class="fi"><button aria-expanded="false"><span>Как подготовиться к визиту?</span><svg class="ic"><use href="#i-plus"/></svg></button><div class="ans"><div><p>Приходите за 10–15 минут до начала, чтобы спокойно переодеться и выпить чая. За 1,5–2 часа до программы лучше не есть плотно. Халат, полотенца и тапочки мы предоставим.</p></div></div></div>
+      <div class="fi"><button aria-expanded="false"><span>Есть ли противопоказания?</span><svg class="ic"><use href="#i-plus"/></svg></button><div class="ans"><div><p>Среди основных — повышенная температура, острые воспалительные и инфекционные состояния, онкология, серьёзные заболевания сердца. При беременности и хронических болезнях лучше заранее посоветоваться с врачом. Администратор подберёт безопасную программу.</p></div></div></div>
+      <div class="fi"><button aria-expanded="false"><span>Где припарковаться?</span><svg class="ic"><use href="#i-plus"/></svg></button><div class="ans"><div><p>Рядом с клубом есть городская парковка на Большом проспекте П.С. и в соседних кварталах. Сообщите администратору при записи, что приедете на автомобиле, — подскажем удобное место.</p></div></div></div>
+      <div class="fi"><button aria-expanded="false"><span>Можно ли перенести запись?</span><svg class="ic"><use href="#i-plus"/></svg></button><div class="ans"><div><p>Да. Напишите или позвоните заранее — подберём новое время. Мы бережно относимся к графику мастеров и гостей, поэтому просим предупреждать как можно раньше.</p></div></div></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sh"><p class="eyebrow">Контакты</p><h2><span class="th">Как нас</span> <b>найти</b></h2></div>
+    <div class="cm">
+      <div>
+        <div class="ci"><small>Адрес</small><b>Санкт-Петербург, Большой проспект П.С., 48</b><span>м. Петроградская · 5 минут пешком</span></div>
+        <div class="ci"><small>Часы работы</small><b>Ежедневно, 10:00 – 22:00</b></div>
+        <div class="ci"><small>Телефон</small><b><a href="tel:+78126408822">+7 (812) 640-88-22</a></b></div>
+        <div class="acts">
           <!-- Замените ссылки Telegram / WhatsApp на актуальные аккаунты клуба -->
           <a class="btn gh sm" href="https://t.me/moro_spa_spb" target="_blank" rel="noopener"><svg class="ic"><use href="#i-tg"/></svg>Telegram</a>
           <a class="btn gh sm" href="https://wa.me/78126408822" target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg>WhatsApp</a>
@@ -600,7 +634,7 @@ h3{font-size:clamp(1.25rem,1rem + .8vw,1.5rem)}
   <div class="box">
     <button class="x" id="mx" aria-label="Закрыть"><svg class="ic"><use href="#i-close"/></svg></button>
     <p class="eyebrow">МОРО СПА</p>
-    <h2 id="mt" style="font-size:1.7rem;padding-right:44px"><span class="th">Онлайн-</span><b>запись</b></h2>
+    <h2 id="mt" style="font-size:1.7rem;padding-right:44px">Онлайн-запись</h2>
     <p class="ctx" id="mc"></p>
     <form id="mf">
       <div class="fd"><label for="fn">Ваше имя</label><input id="fn" name="name" type="text" required autocomplete="name" placeholder="Как к вам обращаться"></div>
